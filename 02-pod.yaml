@@ -12,5 +12,6 @@ spec:
     image: nginx
   - name: almalinux
     image: almalinux:9
+    command: ["sleep", "infinity"]
     ports:
     - containerPort: 80
