@@ -4,7 +4,7 @@ metadata:
   name: error-test
 spec:
   containers:
-  # - name: nginx
-  #   image: dscsrfgefd
-  - name: almalinux
-    image: almalinux:9
+   - name: nginx
+     image: dscsrfgefd
+   -  name: almalinux
+     image: almalinux:9
